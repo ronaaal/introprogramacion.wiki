@@ -49,7 +49,8 @@ Tiene un diseño intuitivo y bastante pulido estéticamente, el cual resulta fá
 * **Mejor flujo de trabajo:**
 Es elegido por profesionales para realizar proyectos de edición de contenido multimedia (imágenes, música y videos), ofimática y programación, gracias a sus flujos de trabajo, aplicaciones preinstaladas y la buena experiencia de usuario.
 ***
-# LINUX
+
+# 3. Linux
 ![](https://phantom-elmundo.unidadeditorial.es/f63778a06bcec91b6ca42723ad6aa9e5/crop/168x72/1032x648/f/jpg/assets/multimedia/imagenes/2021/08/26/16299752237253.jpg)
 
 Linux es el nombre que reciben una serie de sistemas operativos de tipo Unix bajo la licencia GNU GPL (General Public License o Licencia Pública General de GNU) que son su mayoría gratuitos y con todo lo necesario para hacer funcionar un PC, con la peculiaridad de que podemos instalar un sistema muy ligero e ir añadiendo todo lo necesario posteriormente o según lo vayamos necesitando.
